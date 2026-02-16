@@ -8,7 +8,7 @@ while not confirm == "Y" or "N" or "Q":
             credit_number.append(input("The 3rd: "))
             credit_number.append(input("The 4th: "))
             print("Please Confirm your credit card number:")
-            print(f"{credit_number[0]}-{credit_number[1]}-{credit_number[2]}-{credit_number[3]}")
+            print({credit_number[0]}, {credit_number[1]}, {credit_number[2]}, {credit_number[3]}, sep="-")
             confirm = input("Confirm? [Y or N] (Q to quit): ").upper()
             if confirm == "Q":
                   exit()
